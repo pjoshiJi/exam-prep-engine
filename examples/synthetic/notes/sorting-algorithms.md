@@ -1,0 +1,1 @@
+Sorting arranges elements in order. Merge sort divides the input, sorts the parts and merges them, taking O(n log n) time in every case. Quick sort partitions the input around a pivot and is usually fast, but a poor choice of pivots can make it quadratic. A stable sort preserves the order of equal elements.

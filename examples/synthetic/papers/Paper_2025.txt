@@ -1,0 +1,58 @@
+Section A
+Q1(A). Very Short Answer Questions [6 × 1 = 6 Marks]
+(a) What is an array?
+(b) What is a queue?
+(c) What is a leaf node in a binary tree?
+(d) What is an AVL tree?
+(e) What is a vertex in a graph?
+(f) What is a minimum spanning tree?
+Q1(B). Multiple Choice Questions [6 × 1 = 6 Marks]
+(a) Which statement about arrays & linked lists is correct?
+   A. A linked list stores elements in nodes, each linking to the next node.
+   B. It stores no data.
+   C. It cannot be implemented.
+   D. It is always unsorted.
+(b) Which statement about stacks & queues is correct?
+   A. A stack is a last-in, first-out structure.
+   B. It stores no data.
+   C. It cannot be implemented.
+   D. It is always unsorted.
+(c) Which statement about binary trees & bst is correct?
+   A. A binary search tree keeps smaller keys on the left and larger keys on the right.
+   B. It stores no data.
+   C. It cannot be implemented.
+   D. It is always unsorted.
+(d) Which statement about balanced trees & heaps is correct?
+   A. A heap is a complete binary tree in which each parent is ordered before its children.
+   B. It stores no data.
+   C. It cannot be implemented.
+   D. It is always unsorted.
+(e) Which statement about graph traversal is correct?
+   A. Graph traversal visits the vertices of a graph systematically.
+   B. It stores no data.
+   C. It cannot be implemented.
+   D. It is always unsorted.
+(f) Which statement about shortest paths & spanning trees is correct?
+   A. A spanning tree connects all vertices of a connected graph without cycles.
+   B. It stores no data.
+   C. It cannot be implemented.
+   D. It is always unsorted.
+Q2. Short Answer Questions. Attempt any four. [4 × 3 = 12 Marks]
+(a) Give two applications of linked lists.
+(b) Explain how a circular queue works.
+(c) Explain searching in a binary search tree.
+(d) Describe the balance factor of an AVL tree.
+(e) Explain how hashing resolves collisions.
+Section B
+Q3. Long Answer Questions. Attempt any two. [2 × 6 = 12 Marks]
+(a) Discuss the advantages and disadvantages of arrays and linked lists.
+(b) Discuss circular queues and their implementation using arrays.
+(c) Discuss the different traversals of a binary tree.
+Q4. Long Answer Questions. Attempt any two. [2 × 6 = 12 Marks]
+(a) Discuss heap sort and the construction of a max-heap.
+(b) Discuss applications of depth-first search in graphs.
+(c) Discuss Kruskal's algorithm for minimum spanning trees.
+Q5. Long Answer Questions. Attempt any two. [2 × 6 = 12 Marks]
+(a) Discuss quick sort, including its best and worst cases.
+(b) Discuss hash tables and separate chaining.
+(c) Discuss the Bellman-Ford algorithm for shortest paths.

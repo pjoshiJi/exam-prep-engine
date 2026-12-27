@@ -1,0 +1,12 @@
+# Core ML
+sentence-transformers>=3.0
+torch>=2.2
+scikit-learn>=1.4
+numpy>=1.26
+# Rendering (charts + PDFs). After install run: python -m playwright install chromium
+playwright>=1.45
+# Web uploader
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+# System packages (not pip): poppler-utils (pdftotext, pdftoppm, pdfinfo), tesseract-ocr >= 5

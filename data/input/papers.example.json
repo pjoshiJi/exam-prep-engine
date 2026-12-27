@@ -1,0 +1,5 @@
+{
+  "Paper_2024_June": { "label": "Jun 2024", "date": "2024-06-18", "skip_first": 50 },
+  "Paper_2024_Dec":  { "label": "Dec 2024", "date": "2024-12-05", "skip_first": 50 },
+  "Paper_2025_June": { "label": "Jun 2025", "date": "2025-06-28" }
+}

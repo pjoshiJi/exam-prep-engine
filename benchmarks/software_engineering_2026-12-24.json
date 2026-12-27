@@ -1,0 +1,163 @@
+{
+  "exam": "Software Engineering",
+  "date": "2026-12-24",
+  "compared_with": [
+    "20 priority questions with solutions",
+    "Exam Prep Kit",
+    "Predicted Mock Paper"
+  ],
+  "sections": [
+    {
+      "id": "Q1(A)",
+      "title": "Very short answers",
+      "marks": 1,
+      "attempt": 6,
+      "questions": [
+        {
+          "topic": "Cohesion",
+          "status": "direct"
+        },
+        {
+          "topic": "Integration testing",
+          "status": "direct"
+        },
+        {
+          "topic": "Feasibility study",
+          "status": "direct"
+        },
+        {
+          "topic": "Requirement analysis",
+          "status": "direct"
+        },
+        {
+          "topic": "Cost estimation",
+          "status": "direct"
+        },
+        {
+          "topic": "Sequence diagram",
+          "status": "partial"
+        }
+      ]
+    },
+    {
+      "id": "Q1(B)",
+      "title": "Multiple choice questions",
+      "marks": 1,
+      "attempt": 6,
+      "questions": [
+        {
+          "topic": "Software engineering definition",
+          "status": "direct"
+        },
+        {
+          "topic": "Prototype model",
+          "status": "direct"
+        },
+        {
+          "topic": "UML full form",
+          "status": "direct"
+        },
+        {
+          "topic": "Functional testing",
+          "status": "direct"
+        },
+        {
+          "topic": "Validation",
+          "status": "direct"
+        },
+        {
+          "topic": "4 Ps Management Spectrum",
+          "status": "direct"
+        }
+      ]
+    },
+    {
+      "id": "Q2",
+      "title": "Short answers",
+      "marks": 3,
+      "attempt": 4,
+      "questions": [
+        {
+          "topic": "Verification vs validation",
+          "status": "direct"
+        },
+        {
+          "topic": "Gantt vs PERT",
+          "status": "direct"
+        },
+        {
+          "topic": "Software crisis",
+          "status": "direct"
+        },
+        {
+          "topic": "Software project management",
+          "status": "direct"
+        },
+        {
+          "topic": "Object orientation",
+          "status": "partial"
+        }
+      ]
+    },
+    {
+      "id": "Q3",
+      "title": "Long answers",
+      "marks": 6,
+      "attempt": 2,
+      "questions": [
+        {
+          "topic": "SDLC",
+          "status": "direct"
+        },
+        {
+          "topic": "Extreme Programming (XP)",
+          "status": "partial"
+        },
+        {
+          "topic": "Testing principles",
+          "status": "partial"
+        }
+      ]
+    },
+    {
+      "id": "Q4",
+      "title": "Long answers",
+      "marks": 6,
+      "attempt": 2,
+      "questions": [
+        {
+          "topic": "Coupling and cohesion types",
+          "status": "direct"
+        },
+        {
+          "topic": "Functional testing",
+          "status": "direct"
+        },
+        {
+          "topic": "Software project management and 4 Ps",
+          "status": "direct"
+        }
+      ]
+    },
+    {
+      "id": "Q5",
+      "title": "Long answers",
+      "marks": 6,
+      "attempt": 2,
+      "questions": [
+        {
+          "topic": "ER diagram",
+          "status": "direct"
+        },
+        {
+          "topic": "UML types",
+          "status": "direct"
+        },
+        {
+          "topic": "Incremental model",
+          "status": "direct"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "description": "Sanitized summaries of post-exam comparisons made after two university exams in December 2026.",
+  "method": "The actual question papers were compared with study material prepared before each exam. Topic labels are paraphrased; original papers are not included.",
+  "limitations": [
+    "Two exams taken by one student; not an independent or large-scale evaluation.",
+    "Coverage measures overlap with prepared study material, not exam grades.",
+    "The historical comparisons were not rerun with the consolidated v2 pipeline.",
+    "The two papers used different headline measures: overall coverage for Digital Productivity Tools and direct matches for Software Engineering."
+  ],
+  "papers": [
+    {
+      "exam": "Digital Productivity Tools",
+      "date": "2026-12-17",
+      "compared_with": [
+        "Full Digital Productivity Tools notes",
+        "Predicted Mock Paper"
+      ],
+      "total_questions": 26,
+      "covered_questions": 26,
+      "covered_percent": 100,
+      "covered_marks": 60,
+      "total_marks": 60,
+      "mock_paper_questions": 17,
+      "mock_direct_matches": 12,
+      "mock_direct_percent": 46.2,
+      "mock_marks_with_choices": "More than 50 of 60 marks",
+      "recorded_mock_matches": [
+        {
+          "question": "Q2(a)",
+          "topic": "Web browser vs search engine",
+          "mock": "Mock Q1"
+        },
+        {
+          "question": "Q5(a)",
+          "topic": "Ethical concerns of AI tools",
+          "mock": "Mock Q2"
+        },
+        {
+          "question": "Q3(c)",
+          "topic": "Mail Merge steps in MS Word",
+          "mock": "Mock Q11"
+        },
+        {
+          "question": "Q4(b)",
+          "topic": "SmartArt and infographics",
+          "mock": "Mock Q13"
+        },
+        {
+          "question": "Q2(b)",
+          "topic": "Sorting vs filtering in Excel",
+          "mock": "Mock Q8"
+        },
+        {
+          "question": "Q1(b)(d)",
+          "topic": "Relative cell reference (A1)",
+          "mock": "Mock Q10"
+        },
+        {
+          "question": "Q3(b)",
+          "topic": "Creating and formatting a Word document",
+          "mock": "Mock Q7"
+        },
+        {
+          "question": "Q2(c)",
+          "topic": "Save vs Save As",
+          "mock": "Mock Q7"
+        },
+        {
+          "question": "Q5(c)",
+          "topic": "Excel COUNT, AVERAGE, IF and COUNTIF formulas",
+          "mock": "Mock Q6"
+        },
+        {
+          "question": "Q1(b)(a)",
+          "topic": "Excel COUNT, AVERAGE, IF and COUNTIF formulas",
+          "mock": "Mock Q6"
+        },
+        {
+          "question": "Q1(b)(b)",
+          "topic": "Excel COUNT, AVERAGE, IF and COUNTIF formulas",
+          "mock": "Mock Q6"
+        }
+      ],
+      "lightly_covered": [
+        {
+          "question": "Q1(a)(iii)",
+          "topic": "Wired vs wireless",
+          "note": "Covered through Ethernet and Wi-Fi"
+        },
+        {
+          "question": "Q1(b)(c)",
+          "topic": "Page Layout",
+          "note": "Covered under page setup, orientation and margins"
+        }
+      ],
+      "notes_only_topics": [
+        "RAM vs ROM",
+        "System vs application software",
+        "ALU",
+        "Cache",
+        "First- and second-generation computers",
+        "IP/DNS",
+        "Firewalls and antivirus",
+        "Input/output devices",
+        "Version control",
+        "PivotTable steps",
+        "Animation vs transitions",
+        "Cloud computing"
+      ]
+    },
+    {
+      "exam": "Software Engineering",
+      "date": "2026-12-24",
+      "compared_with": [
+        "20 priority questions with solutions",
+        "Exam Prep Kit",
+        "Predicted Mock Paper"
+      ],
+      "total_questions": 26,
+      "direct_matches": 22,
+      "direct_percent": 84.6,
+      "briefly_covered_questions": 4,
+      "covered_questions": 26,
+      "reported_covered_marks": 54,
+      "total_marks": 60,
+      "reported_covered_marks_percent": 90,
+      "strict_direct_only_marks": 53,
+      "strict_direct_only_marks_percent": 88.3,
+      "marks_note": "The original report counted Q1(A) as 6/6 covered, including a brief mention of Sequence diagram. Counting only direct matches gives 53/60.",
+      "details": "software_engineering_2026-12-24.json"
+    }
+  ]
+}

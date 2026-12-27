@@ -1,0 +1,753 @@
+{
+  "exam": "UGC NET Psychology (NTA, subject code 04)",
+  "paper": "Paper 2 (Psychology)",
+  "marks_per_question": 2,
+  "questions_per_paper": 100,
+  "units": {
+    "1": "Emergence of Psychology",
+    "2": "Research Methodology & Statistics",
+    "3": "Psychological Testing",
+    "4": "Biological Basis of Behaviour",
+    "5": "Attention, Perception, Learning, Memory",
+    "6": "Thinking, Intelligence & Creativity",
+    "7": "Personality, Motivation, Emotion, Stress",
+    "8": "Social Psychology",
+    "9": "Human Development & Interventions",
+    "10": "Emerging Areas"
+  },
+  "topics": [
+    {
+      "unit": 1,
+      "name": "Schools of psychology",
+      "description": "structuralism functionalism behaviorism gestalt school Wundt Titchener James Dilthey psychoanalysis humanistic existential transpersonal cognitive revolution",
+      "keywords": [
+        "wundt",
+        "titchener",
+        "structuralism",
+        "functionalism",
+        "dilthey",
+        "school",
+        "introspection"
+      ]
+    },
+    {
+      "unit": 1,
+      "name": "Indian psychology & paradigms",
+      "description": "Bhagavad Gita Buddhism Sufism Integral Yoga Aurobindo Indian psychology positivism epistemology ontology paradigm social constructionism",
+      "keywords": [
+        "gita",
+        "buddh",
+        "sufi",
+        "yoga",
+        "aurobindo",
+        "indian",
+        "paradigm",
+        "positivism",
+        "epistemolog",
+        "ontolog",
+        "constructionism",
+        "vedanta",
+        "upanishad"
+      ]
+    },
+    {
+      "unit": 2,
+      "name": "Research design & methods",
+      "description": "research design variables hypothesis sampling experimental quasi-experimental field study survey interview ethics",
+      "keywords": [
+        "hypothesis",
+        "sampling",
+        "variable",
+        "experimental",
+        "quasi",
+        "design",
+        "ethic",
+        "random",
+        "control group",
+        "field"
+      ]
+    },
+    {
+      "unit": 2,
+      "name": "Qualitative research methods",
+      "description": "qualitative grounded theory phenomenology ethnography focus group narrative case study thematic analysis",
+      "keywords": [
+        "grounded",
+        "phenomenolog",
+        "ethnograph",
+        "focus group",
+        "narrative",
+        "qualitative",
+        "case study",
+        "thematic"
+      ]
+    },
+    {
+      "unit": 2,
+      "name": "Statistics: tests & normal curve",
+      "description": "t-test non-parametric Mann-Whitney Wilcoxon Kruskal-Wallis Friedman chi-square normal probability curve skewness kurtosis mean median standard deviation type I error power effect size",
+      "keywords": [
+        "t test",
+        "t-test",
+        "mann",
+        "wilcoxon",
+        "kruskal",
+        "friedman",
+        "chi",
+        "normal",
+        "skew",
+        "kurtosis",
+        "median",
+        "mean",
+        "deviation",
+        "type i",
+        "error",
+        "power",
+        "effect size",
+        "parametric",
+        "sign test",
+        "significance"
+      ]
+    },
+    {
+      "unit": 2,
+      "name": "Correlation, regression & factor analysis",
+      "description": "correlation product moment rank order biserial point biserial tetrachoric phi partial multiple correlation regression factor analysis rotation eigenvalue",
+      "keywords": [
+        "correlat",
+        "regression",
+        "biserial",
+        "tetrachoric",
+        "phi",
+        "factor",
+        "eigen",
+        "scree",
+        "rotation",
+        "varimax",
+        "partial"
+      ]
+    },
+    {
+      "unit": 2,
+      "name": "Experimental designs & ANOVA",
+      "description": "ANOVA factorial design randomized block repeated measures Latin square MANOVA ANCOVA interaction single-subject time series",
+      "keywords": [
+        "anova",
+        "factorial",
+        "latin",
+        "manova",
+        "ancova",
+        "repeated measure",
+        "block",
+        "interaction",
+        "single-subject",
+        "single subject",
+        "counterbalanc"
+      ]
+    },
+    {
+      "unit": 3,
+      "name": "Reliability, validity & norms",
+      "description": "reliability validity norms test-retest split-half Cronbach alpha KR-20 construct validity content validity standard error of measurement percentile standard score",
+      "keywords": [
+        "reliab",
+        "validity",
+        "norm",
+        "split",
+        "cronbach",
+        "kuder",
+        "retest",
+        "standard error",
+        "percentile",
+        "stanine",
+        "z score",
+        "convergent",
+        "discriminant"
+      ]
+    },
+    {
+      "unit": 3,
+      "name": "Test construction & item analysis",
+      "description": "item writing item analysis difficulty index discrimination index test construction standardization item response theory",
+      "keywords": [
+        "item",
+        "difficulty",
+        "discrimination index",
+        "standardiz",
+        "construction",
+        "irt"
+      ]
+    },
+    {
+      "unit": 3,
+      "name": "Specific tests & attitude scales",
+      "description": "Rorschach TAT MMPI 16PF NEO WAIS Stanford-Binet Raven Likert Thurstone semantic differential Stapel interest inventory projective",
+      "keywords": [
+        "rorschach",
+        "tat",
+        "mmpi",
+        "16pf",
+        "neo",
+        "wais",
+        "wechsler",
+        "binet",
+        "raven",
+        "likert",
+        "thurstone",
+        "semantic differential",
+        "stapel",
+        "projective",
+        "inventory",
+        "bender",
+        "scale"
+      ]
+    },
+    {
+      "unit": 4,
+      "name": "Neurons & neurotransmitters",
+      "description": "neuron axon dendrite synapse action potential myelin neurotransmitter dopamine serotonin GABA acetylcholine glutamate",
+      "keywords": [
+        "neuron",
+        "axon",
+        "dendrit",
+        "synap",
+        "action potential",
+        "myelin",
+        "dopamine",
+        "serotonin",
+        "gaba",
+        "acetylcholine",
+        "glutamate",
+        "neurotransmitter",
+        "ion"
+      ]
+    },
+    {
+      "unit": 4,
+      "name": "Brain structure & methods",
+      "description": "brain lobes cortex hippocampus amygdala hypothalamus thalamus cerebellum limbic system Broca Wernicke EEG fMRI PET lesion",
+      "keywords": [
+        "brain",
+        "cortex",
+        "lobe",
+        "hippocamp",
+        "amygdala",
+        "hypothalam",
+        "thalamus",
+        "cerebell",
+        "limbic",
+        "broca",
+        "wernicke",
+        "eeg",
+        "fmri",
+        "pet",
+        "lesion",
+        "basal ganglia",
+        "corpus"
+      ]
+    },
+    {
+      "unit": 4,
+      "name": "Endocrine, genetics & sensory systems",
+      "description": "endocrine hormones pituitary adrenal thyroid chromosome Down syndrome Klinefelter Turner twin studies adoption sensory receptors retina rods cones hearing",
+      "keywords": [
+        "hormone",
+        "endocrin",
+        "pituitar",
+        "adrenal",
+        "thyroid",
+        "chromosom",
+        "down syndrome",
+        "klinefelter",
+        "turner",
+        "twin",
+        "adoption",
+        "gene",
+        "receptor",
+        "retina",
+        "rods",
+        "cones",
+        "cochlea",
+        "sensation"
+      ]
+    },
+    {
+      "unit": 4,
+      "name": "Sleep, hunger & biological motivation",
+      "description": "sleep REM NREM circadian hunger thirst sex drive biological basis of motivation",
+      "keywords": [
+        "sleep",
+        "rem",
+        "circadian",
+        "hunger",
+        "thirst",
+        "satiety",
+        "leptin"
+      ]
+    },
+    {
+      "unit": 5,
+      "name": "Attention & perception",
+      "description": "attention filter model Broadbent Treisman selective attention perception gestalt laws figure ground constancy illusion depth perception",
+      "keywords": [
+        "attention",
+        "broadbent",
+        "treisman",
+        "filter",
+        "perception",
+        "perceptual",
+        "gestalt",
+        "figure",
+        "constancy",
+        "illusion",
+        "depth",
+        "monocular",
+        "binocular",
+        "pattern recognition"
+      ]
+    },
+    {
+      "unit": 5,
+      "name": "Signal detection & psychophysics",
+      "description": "signal detection theory hits false alarm d prime threshold Weber Fechner subliminal psychophysics",
+      "keywords": [
+        "signal detection",
+        "false alarm",
+        "hit",
+        "weber",
+        "fechner",
+        "threshold",
+        "subliminal",
+        "psychophysic",
+        "jnd"
+      ]
+    },
+    {
+      "unit": 5,
+      "name": "Classical & operant conditioning",
+      "description": "classical conditioning Pavlov operant Skinner reinforcement schedules extinction punishment shaping behaviour modification Thorndike Hull Guthrie",
+      "keywords": [
+        "conditioning",
+        "pavlov",
+        "skinner",
+        "reinforce",
+        "schedule",
+        "extinction",
+        "punishment",
+        "shaping",
+        "thorndike",
+        "hull",
+        "guthrie",
+        "operant",
+        "stimulus",
+        "spontaneous recovery"
+      ]
+    },
+    {
+      "unit": 5,
+      "name": "Cognitive & observational learning",
+      "description": "latent learning Tolman observational learning Bandura insight learning Kohler verbal learning discrimination learning",
+      "keywords": [
+        "latent",
+        "tolman",
+        "bandura",
+        "observational",
+        "insight",
+        "kohler",
+        "verbal learning",
+        "modeling",
+        "cognitive map"
+      ]
+    },
+    {
+      "unit": 5,
+      "name": "Memory & forgetting",
+      "description": "memory encoding storage retrieval sensory memory short-term working memory long-term episodic semantic procedural forgetting interference decay Ebbinghaus levels of processing",
+      "keywords": [
+        "memory",
+        "encoding",
+        "retrieval",
+        "forgetting",
+        "interference",
+        "decay",
+        "ebbinghaus",
+        "episodic",
+        "semantic",
+        "procedural",
+        "working memory",
+        "recall",
+        "recognition",
+        "baddeley",
+        "atkinson",
+        "craik",
+        "amnesia"
+      ]
+    },
+    {
+      "unit": 6,
+      "name": "Thinking, problem solving & decision making",
+      "description": "thinking concept formation reasoning deductive inductive problem solving heuristics algorithm functional fixedness decision making metacognition language and thought",
+      "keywords": [
+        "concept",
+        "reasoning",
+        "deductive",
+        "inductive",
+        "problem solving",
+        "heuristic",
+        "algorithm",
+        "fixedness",
+        "decision",
+        "metacogni",
+        "language",
+        "whorf",
+        "prototype",
+        "framing"
+      ]
+    },
+    {
+      "unit": 6,
+      "name": "Theories of intelligence",
+      "description": "intelligence Spearman g factor Thurstone primary mental abilities Cattell fluid crystallized Gardner multiple intelligences Sternberg triarchic Goleman emotional intelligence PASS Das Jensen",
+      "keywords": [
+        "intelligence",
+        "spearman",
+        "thurstone",
+        "cattell",
+        "gardner",
+        "sternberg",
+        "goleman",
+        "pass",
+        "das",
+        "jensen",
+        "fluid",
+        "crystalli",
+        "iq",
+        "guilford"
+      ]
+    },
+    {
+      "unit": 6,
+      "name": "Creativity",
+      "description": "creativity divergent thinking Torrance Guilford Getzels Jackson Wallach Kogan creative process",
+      "keywords": [
+        "creativ",
+        "divergent",
+        "torrance",
+        "getzels",
+        "wallach",
+        "kogan",
+        "convergent"
+      ]
+    },
+    {
+      "unit": 7,
+      "name": "Personality theories",
+      "description": "personality Freud id ego superego defense mechanism Jung Adler Horney Erikson trait Allport Cattell Eysenck Big Five Rogers Maslow self Rotter locus of control Kelly",
+      "keywords": [
+        "personality",
+        "freud",
+        "ego",
+        "defense",
+        "defence",
+        "jung",
+        "adler",
+        "horney",
+        "trait",
+        "allport",
+        "eysenck",
+        "big five",
+        "rogers",
+        "locus",
+        "kelly",
+        "archetype",
+        "repression",
+        "projection",
+        "neo-freud",
+        "introvert"
+      ]
+    },
+    {
+      "unit": 7,
+      "name": "Motivation theories",
+      "description": "motivation instinct drive arousal Yerkes-Dodson need hierarchy Maslow achievement McClelland affiliation power flow self-regulation sensation seeking Zuckerman",
+      "keywords": [
+        "motivat",
+        "drive",
+        "arousal",
+        "yerkes",
+        "hierarchy of need",
+        "maslow",
+        "achievement",
+        "mcclelland",
+        "affiliation",
+        "flow",
+        "sensation seeking",
+        "zuckerman",
+        "incentive",
+        "self-determination",
+        "intrinsic"
+      ]
+    },
+    {
+      "unit": 7,
+      "name": "Emotion, stress & coping",
+      "description": "emotion James-Lange Cannon-Bard Schachter-Singer Lazarus appraisal stress general adaptation syndrome Selye coping Type A behaviour conflict approach avoidance",
+      "keywords": [
+        "emotion",
+        "james",
+        "cannon",
+        "schachter",
+        "lazarus",
+        "appraisal",
+        "stress",
+        "selye",
+        "adaptation syndrome",
+        "coping",
+        "type a",
+        "conflict",
+        "approach",
+        "avoidance",
+        "frustration",
+        "burnout"
+      ]
+    },
+    {
+      "unit": 8,
+      "name": "Social cognition, attitudes & attribution",
+      "description": "attribution Kelley Heider fundamental attribution error cognitive dissonance Festinger attitude change persuasion elaboration likelihood stereotype prejudice social cognition",
+      "keywords": [
+        "attribut",
+        "kelley",
+        "heider",
+        "dissonance",
+        "festinger",
+        "attitude",
+        "persuasi",
+        "elaboration",
+        "stereotype",
+        "prejudice",
+        "schema",
+        "self-serving",
+        "impression"
+      ]
+    },
+    {
+      "unit": 8,
+      "name": "Social influence & groups",
+      "description": "conformity Asch obedience Milgram compliance foot in the door social facilitation social loafing groupthink leadership group dynamics bystander prosocial aggression",
+      "keywords": [
+        "conform",
+        "asch",
+        "obedien",
+        "milgram",
+        "compliance",
+        "foot",
+        "door",
+        "facilitation",
+        "loafing",
+        "groupthink",
+        "leadership",
+        "group",
+        "bystander",
+        "prosocial",
+        "aggress",
+        "deindividuation",
+        "reactance",
+        "altruism"
+      ]
+    },
+    {
+      "unit": 8,
+      "name": "Intergroup relations & applied social",
+      "description": "social identity theory minimal group realistic conflict relative deprivation equity theory social exchange balance theory personal space crowding territoriality environment law",
+      "keywords": [
+        "social identity",
+        "minimal group",
+        "realistic conflict",
+        "relative deprivation",
+        "equity",
+        "exchange",
+        "balance",
+        "personal space",
+        "crowding",
+        "territorial",
+        "sherif",
+        "tajfel",
+        "intergroup"
+      ]
+    },
+    {
+      "unit": 9,
+      "name": "Developmental theories & lifespan",
+      "description": "development Piaget stages Vygotsky zone of proximal development Erikson psychosocial Kohlberg moral development attachment Bowlby Ainsworth aging adolescence",
+      "keywords": [
+        "piaget",
+        "vygotsky",
+        "erikson",
+        "kohlberg",
+        "moral",
+        "attachment",
+        "bowlby",
+        "ainsworth",
+        "adolesc",
+        "infan",
+        "child",
+        "develop",
+        "aging",
+        "sensorimotor",
+        "operational",
+        "conservation"
+      ]
+    },
+    {
+      "unit": 9,
+      "name": "Psychopathology & classification",
+      "description": "psychopathology DSM ICD schizophrenia depression anxiety disorder mental status examination personality disorder diagnosis causes",
+      "keywords": [
+        "dsm",
+        "icd",
+        "schizophren",
+        "depress",
+        "anxiety",
+        "disorder",
+        "mental status",
+        "phobia",
+        "bipolar",
+        "obsessive",
+        "ptsd",
+        "abnormal",
+        "delusion",
+        "hallucination",
+        "autism",
+        "adhd"
+      ]
+    },
+    {
+      "unit": 9,
+      "name": "Psychotherapies & counselling",
+      "description": "psychotherapy psychoanalysis client-centered Gestalt therapy REBT CBT ACT DBT MBCT behaviour therapy systematic desensitization transactional analysis family therapy counselling skills",
+      "keywords": [
+        "therap",
+        "rebt",
+        "cbt",
+        "ellis",
+        "beck",
+        "desensiti",
+        "client-centered",
+        "client centred",
+        "gestalt therapy",
+        "transactional",
+        "counsel",
+        "mbct",
+        "dialectic",
+        "acceptance",
+        "exposure",
+        "token economy",
+        "psychoanalysis",
+        "free association"
+      ]
+    },
+    {
+      "unit": 9,
+      "name": "Educational psychology & guidance",
+      "description": "school guidance teacher effectiveness educational achievement learning in school",
+      "keywords": [
+        "school",
+        "teacher",
+        "student",
+        "classroom",
+        "educational",
+        "guidance"
+      ]
+    },
+    {
+      "unit": 10,
+      "name": "Wellbeing, positive & health psychology",
+      "description": "wellbeing hedonic eudaimonic character strengths resilience post-traumatic growth health behaviours psychoneuroimmunology chronic disease",
+      "keywords": [
+        "well-being",
+        "wellbeing",
+        "hedonic",
+        "eudaim",
+        "eudem",
+        "character strength",
+        "resilien",
+        "post-traumatic growth",
+        "health",
+        "immun",
+        "positive psychology",
+        "seligman",
+        "happiness",
+        "perma"
+      ]
+    },
+    {
+      "unit": 10,
+      "name": "Gender, disability, peace & technology",
+      "description": "gender poverty disability migration stigma marginalization domestic violence peace psychology conflict resolution cyber bullying digital learning",
+      "keywords": [
+        "gender",
+        "poverty",
+        "disabilit",
+        "migration",
+        "stigma",
+        "marginal",
+        "violence",
+        "abuse",
+        "peace",
+        "cyber",
+        "digital",
+        "internet",
+        "media"
+      ]
+    }
+  ],
+  "other_sections": [
+    {
+      "name": "Paper 1 (General)",
+      "units": [
+        {
+          "name": "Teaching Aptitude",
+          "description": "teaching methods learner characteristics evaluation systems"
+        },
+        {
+          "name": "Research Aptitude",
+          "description": "research methods steps thesis writing ethics"
+        },
+        {
+          "name": "Comprehension",
+          "description": "reading passage"
+        },
+        {
+          "name": "Communication",
+          "description": "types barriers mass media classroom communication"
+        },
+        {
+          "name": "Mathematical Reasoning",
+          "description": "number series percentage ratio profit loss interest averages"
+        },
+        {
+          "name": "Logical Reasoning",
+          "description": "syllogism argument fallacy Indian logic Pramana venn diagram analogies"
+        },
+        {
+          "name": "Data Interpretation",
+          "description": "table chart graph data"
+        },
+        {
+          "name": "ICT",
+          "description": "computer internet email digital initiatives abbreviations"
+        },
+        {
+          "name": "People Development Environment",
+          "description": "pollution climate sustainable development disaster natural resources"
+        },
+        {
+          "name": "Higher Education System",
+          "description": "institutions policies NEP UGC value education governance"
+        }
+      ]
+    }
+  ],
+  "microtopics_file": "config/microtopics/ugc_net_psychology.json"
+}

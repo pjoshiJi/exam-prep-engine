@@ -1,0 +1,1 @@
+A stack removes the most recently added element first. Think of a pile of plates. A queue removes the element that arrived first, like people waiting in a line. Stacks help with function calls and expression evaluation, while queues help with scheduling and breadth-first search.

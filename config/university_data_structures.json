@@ -1,0 +1,140 @@
+{
+  "exam": "Example University — Data Structures",
+  "paper": "Theory paper",
+  "marks_per_question": 1,
+  "questions_per_paper": 26,
+  "units": {
+    "1": "Linear structures",
+    "2": "Trees",
+    "3": "Graphs",
+    "4": "Sorting & searching"
+  },
+  "topics": [
+    {
+      "unit": 1,
+      "name": "Arrays & linked lists",
+      "description": "array indexing insertion deletion singly doubly circular linked list traversal",
+      "keywords": [
+        "array",
+        "linked list",
+        "node",
+        "pointer",
+        "traversal",
+        "doubly",
+        "circular"
+      ]
+    },
+    {
+      "unit": 1,
+      "name": "Stacks & queues",
+      "description": "stack push pop infix postfix conversion queue circular queue deque priority queue",
+      "keywords": [
+        "stack",
+        "queue",
+        "push",
+        "pop",
+        "postfix",
+        "infix",
+        "deque",
+        "enqueue"
+      ]
+    },
+    {
+      "unit": 2,
+      "name": "Binary trees & BST",
+      "description": "binary tree traversal inorder preorder postorder binary search tree insertion deletion height",
+      "keywords": [
+        "binary tree",
+        "inorder",
+        "preorder",
+        "postorder",
+        "bst",
+        "height",
+        "leaf"
+      ]
+    },
+    {
+      "unit": 2,
+      "name": "Balanced trees & heaps",
+      "description": "AVL rotation red-black B-tree heap heapify priority",
+      "keywords": [
+        "avl",
+        "rotation",
+        "red-black",
+        "b-tree",
+        "heap",
+        "heapify"
+      ]
+    },
+    {
+      "unit": 3,
+      "name": "Graph traversal",
+      "description": "graph representation adjacency matrix list BFS DFS topological sort connected components",
+      "keywords": [
+        "graph",
+        "bfs",
+        "dfs",
+        "adjacency",
+        "topological",
+        "vertex",
+        "edge"
+      ]
+    },
+    {
+      "unit": 3,
+      "name": "Shortest paths & spanning trees",
+      "description": "Dijkstra Bellman-Ford Floyd Warshall minimum spanning tree Prim Kruskal",
+      "keywords": [
+        "dijkstra",
+        "bellman",
+        "floyd",
+        "spanning",
+        "prim",
+        "kruskal",
+        "shortest"
+      ]
+    },
+    {
+      "unit": 4,
+      "name": "Sorting algorithms",
+      "description": "bubble selection insertion merge quick heap sort complexity stability",
+      "keywords": [
+        "sort",
+        "merge",
+        "quick",
+        "bubble",
+        "insertion",
+        "stable",
+        "pivot"
+      ]
+    },
+    {
+      "unit": 4,
+      "name": "Searching & hashing",
+      "description": "linear binary search hashing collision chaining open addressing load factor",
+      "keywords": [
+        "search",
+        "binary search",
+        "hash",
+        "collision",
+        "chaining",
+        "probing",
+        "load factor"
+      ]
+    }
+  ],
+  "other_sections": [],
+  "microtopics_file": null,
+  "pipeline": "v2",
+  "type_marks": {
+    "vsa": 1,
+    "mcq": 1,
+    "short": 3,
+    "long": 6
+  },
+  "blueprint": "config/blueprints/university_60.json",
+  "excluded_topics": [
+    "relational algebra",
+    "SQL join"
+  ]
+}

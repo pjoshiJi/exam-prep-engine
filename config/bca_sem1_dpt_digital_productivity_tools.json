@@ -1,0 +1,217 @@
+{
+  "exam": "BCA Sem 1 — Digital Productivity Tools (BCA-101 GE)",
+  "marks_per_question": 5,
+  "questions_per_paper": 12,
+  "units": {
+    "1": "Digital literacy, computers, internet, communication, safety",
+    "2": "Word processing",
+    "3": "Spreadsheets (Excel)",
+    "4": "Presentations (PowerPoint)",
+    "5": "Cloud, collaboration and AI tools"
+  },
+  "topics": [
+    {
+      "unit": 1,
+      "name": "Digital literacy & digital transformation",
+      "description": "digital literacy digital transformation digital skills e-governance e-learning",
+      "keywords": [
+        "digital literacy",
+        "digital transformation",
+        "e-learning",
+        "digital india"
+      ]
+    },
+    {
+      "unit": 1,
+      "name": "Computer systems overview",
+      "description": "computer hardware software memory ram rom cpu input output devices types of computers number system binary hexadecimal conversion assembler",
+      "keywords": [
+        "memory",
+        "binary",
+        "hexadecimal",
+        "cpu",
+        "assembler",
+        "computer",
+        "hardware"
+      ]
+    },
+    {
+      "unit": 1,
+      "name": "Operating systems & file management",
+      "description": "operating system windows linux files folders file management directory",
+      "keywords": [
+        "operating system",
+        "file management",
+        "folder",
+        "windows",
+        "linux"
+      ]
+    },
+    {
+      "unit": 1,
+      "name": "Internet, browsers & search techniques",
+      "description": "internet fundamentals web browser search engine url ip address www search techniques",
+      "keywords": [
+        "browser",
+        "search engine",
+        "internet",
+        "url",
+        "www"
+      ]
+    },
+    {
+      "unit": 1,
+      "name": "Email, digital communication & collaboration platforms",
+      "description": "email etiquette professional email digital communication tools video conferencing",
+      "keywords": [
+        "email",
+        "etiquette",
+        "communication"
+      ]
+    },
+    {
+      "unit": 1,
+      "name": "Online safety & cyber hygiene",
+      "description": "cyber security online safety phishing malware password privacy virus firewall cyber hygiene",
+      "keywords": [
+        "cyber",
+        "phishing",
+        "malware",
+        "password",
+        "virus",
+        "security"
+      ]
+    },
+    {
+      "unit": 2,
+      "name": "Word processing, formatting & tables",
+      "description": "ms word features create save open format document character paragraph formatting tables images shapes headers footers",
+      "keywords": [
+        "ms word",
+        "word processing",
+        "formatting",
+        "paragraph",
+        "header",
+        "footer",
+        "table"
+      ]
+    },
+    {
+      "unit": 2,
+      "name": "Mail merge, templates & collaborative editing",
+      "description": "mail merge templates resume report writing track changes version control collaborative editing",
+      "keywords": [
+        "mail merge",
+        "template",
+        "resume",
+        "track changes",
+        "version"
+      ]
+    },
+    {
+      "unit": 3,
+      "name": "Spreadsheet basics & cell references",
+      "description": "ms excel features data entry formatting cell reference relative absolute mixed workbook worksheet",
+      "keywords": [
+        "excel",
+        "spreadsheet",
+        "cell reference",
+        "relative",
+        "absolute",
+        "worksheet"
+      ]
+    },
+    {
+      "unit": 3,
+      "name": "Formulae, functions & logical functions",
+      "description": "formulae functions mathematical statistical logical if and or sum average vlookup count",
+      "keywords": [
+        "function",
+        "formula",
+        "if(",
+        "sum",
+        "vlookup",
+        "logical"
+      ]
+    },
+    {
+      "unit": 3,
+      "name": "Charts, sorting, filtering, validation & PivotTable",
+      "description": "charts graphs sorting filtering conditional formatting data validation pivottable dashboard data analysis protect spreadsheet",
+      "keywords": [
+        "chart",
+        "sort",
+        "filter",
+        "conditional formatting",
+        "pivottable",
+        "validation",
+        "dashboard"
+      ]
+    },
+    {
+      "unit": 4,
+      "name": "Presentation design, layouts & themes",
+      "description": "powerpoint features slide layout themes templates design principles colour font views slide master",
+      "keywords": [
+        "powerpoint",
+        "slide",
+        "layout",
+        "theme",
+        "design principle",
+        "view"
+      ]
+    },
+    {
+      "unit": 4,
+      "name": "SmartArt, infographics, multimedia, animation & transitions",
+      "description": "smartart infographics multimedia animation transition effects delivering presentation online presentation screen recording",
+      "keywords": [
+        "smartart",
+        "infographic",
+        "animation",
+        "transition",
+        "multimedia",
+        "screen recording"
+      ]
+    },
+    {
+      "unit": 5,
+      "name": "Cloud storage & file sharing",
+      "description": "cloud storage google drive onedrive file sharing permissions public private hybrid community cloud",
+      "keywords": [
+        "cloud",
+        "google drive",
+        "onedrive",
+        "storage",
+        "sharing"
+      ]
+    },
+    {
+      "unit": 5,
+      "name": "Online collaboration & cloud office suites",
+      "description": "online collaboration google workspace microsoft teams zoom slack synchronous asynchronous wiki",
+      "keywords": [
+        "collaboration",
+        "google workspace",
+        "teams",
+        "zoom",
+        "slack",
+        "synchronous",
+        "wiki"
+      ]
+    },
+    {
+      "unit": 5,
+      "name": "AI productivity tools & responsible AI",
+      "description": "ai productivity tools ai assisted writing presentation data analysis ethics bias privacy copyright misinformation future trends",
+      "keywords": [
+        "ai",
+        "artificial intelligence",
+        "bias",
+        "copyright",
+        "misinformation",
+        "ethic"
+      ]
+    }
+  ]
+}

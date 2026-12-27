@@ -1,0 +1,58 @@
+Section A
+Q1(A). Very Short Answer Questions [6 × 1 = 6 Marks]
+(a) Define a linked list.
+(b) Define a stack.
+(c) Define a binary search tree.
+(d) Define a heap.
+(e) Define graph traversal.
+(f) Define a spanning tree.
+Q1(B). Multiple Choice Questions [6 × 1 = 6 Marks]
+(a) Which structure gives constant-time access by index?
+   A. Array
+   B. Singly linked list
+   C. Stack
+   D. Queue
+(b) Which structure follows first-in, first-out order?
+   A. Stack
+   B. Queue
+   C. Tree
+   D. Heap
+(c) Which traversal of a binary search tree visits keys in sorted order?
+   A. Preorder
+   B. Postorder
+   C. Inorder
+   D. Level order
+(d) What is the root of a min-heap?
+   A. The largest element
+   B. The smallest element
+   C. A random element
+   D. The median
+(e) Which data structure does breadth-first search use?
+   A. Stack
+   B. Queue
+   C. Heap
+   D. Hash table
+(f) Which algorithm finds a minimum spanning tree?
+   A. Kruskal's algorithm
+   B. Binary search
+   C. Merge sort
+   D. Linear search
+Q2. Short Answer Questions. Attempt any four. [4 × 3 = 12 Marks]
+(a) Differentiate between an array and a linked list.
+(b) Explain push and pop operations on a stack.
+(c) Explain insertion into a binary search tree.
+(d) Describe how a binary heap maintains its order.
+(e) Compare breadth-first and depth-first graph traversal.
+Section B
+Q3. Long Answer Questions. Attempt any two. [2 × 6 = 12 Marks]
+(a) Explain how to reverse a singly linked list and analyse its complexity.
+(b) Explain the use of a stack to evaluate postfix expressions.
+(c) Explain deletion from a binary search tree with examples.
+Q4. Long Answer Questions. Attempt any two. [2 × 6 = 12 Marks]
+(a) Explain AVL tree rotations with suitable examples.
+(b) Explain breadth-first and depth-first traversal of a graph.
+(c) Explain Dijkstra's algorithm for finding shortest paths.
+Q5. Long Answer Questions. Attempt any two. [2 × 6 = 12 Marks]
+(a) Explain merge sort and analyse its time complexity.
+(b) Explain binary search and the conditions required to use it.
+(c) Explain Prim's algorithm for constructing a minimum spanning tree.

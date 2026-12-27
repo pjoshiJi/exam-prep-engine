@@ -1,0 +1,1 @@
+Breadth-first search visits a graph level by level using a queue. It finds shortest paths when every edge has the same cost. Depth-first search follows one path as far as possible before going back, using recursion or a stack. Mark visited vertices so that cycles do not cause repeated work.

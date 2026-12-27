@@ -1,0 +1,54 @@
+{
+  "name": "University 60-mark paper",
+  "total_marks": 60,
+  "sections": [
+    {
+      "id": "Q1(A)",
+      "title": "Very short answers",
+      "kind": "vsa",
+      "count": 6,
+      "attempt": 6,
+      "marks": 1
+    },
+    {
+      "id": "Q1(B)",
+      "title": "Multiple choice questions",
+      "kind": "mcq",
+      "count": 6,
+      "attempt": 6,
+      "marks": 1
+    },
+    {
+      "id": "Q2",
+      "title": "Short answers",
+      "kind": "short",
+      "count": 5,
+      "attempt": 4,
+      "marks": 3
+    },
+    {
+      "id": "Q3",
+      "title": "Long answers",
+      "kind": "long",
+      "count": 3,
+      "attempt": 2,
+      "marks": 6
+    },
+    {
+      "id": "Q4",
+      "title": "Long answers",
+      "kind": "long",
+      "count": 3,
+      "attempt": 2,
+      "marks": 6
+    },
+    {
+      "id": "Q5",
+      "title": "Long answers",
+      "kind": "long",
+      "count": 3,
+      "attempt": 2,
+      "marks": 6
+    }
+  ]
+}

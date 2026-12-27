@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+venv-ml/
+*.egg-info/
+
+# Local inputs and generated output
+data/input/*
+!data/input/.gitkeep
+!data/input/papers.example.json
+output/*
+!output/.gitkeep
+/notes/
+*.pdf
+config/microtopics/
+
+# Local secrets
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

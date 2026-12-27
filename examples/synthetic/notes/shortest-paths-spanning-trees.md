@@ -1,0 +1,1 @@
+Dijkstra's algorithm finds shortest paths from one vertex when edge weights are not negative. Bellman-Ford also handles negative edge weights and can detect negative cycles. A minimum spanning tree connects every vertex with the smallest possible total edge weight. Kruskal's and Prim's algorithms both construct such a tree.

@@ -1,0 +1,148 @@
+{
+  "solutions": [
+    {
+      "topic": "Arrays & linked lists",
+      "kind": "vsa",
+      "question": "Define a linked list.",
+      "answer": "A linked list stores elements in nodes, each linking to the next node."
+    },
+    {
+      "topic": "Arrays & linked lists",
+      "kind": "mcq",
+      "question": "Which structure gives constant-time access by index?",
+      "answer": "A. Array",
+      "options": [
+        "Array",
+        "Singly linked list",
+        "Stack",
+        "Queue"
+      ]
+    },
+    {
+      "topic": "Stacks & queues",
+      "kind": "vsa",
+      "question": "Define a stack.",
+      "answer": "A stack is a last-in, first-out structure."
+    },
+    {
+      "topic": "Stacks & queues",
+      "kind": "mcq",
+      "question": "Which structure follows first-in, first-out order?",
+      "answer": "B. Queue",
+      "options": [
+        "Stack",
+        "Queue",
+        "Tree",
+        "Heap"
+      ]
+    },
+    {
+      "topic": "Binary trees & BST",
+      "kind": "vsa",
+      "question": "Define a binary search tree.",
+      "answer": "A binary search tree keeps smaller keys on the left and larger keys on the right."
+    },
+    {
+      "topic": "Binary trees & BST",
+      "kind": "mcq",
+      "question": "Which traversal of a binary search tree visits keys in sorted order?",
+      "answer": "C. Inorder",
+      "options": [
+        "Preorder",
+        "Postorder",
+        "Inorder",
+        "Level order"
+      ]
+    },
+    {
+      "topic": "Balanced trees & heaps",
+      "kind": "vsa",
+      "question": "Define a heap.",
+      "answer": "A heap is a complete binary tree in which each parent is ordered before its children."
+    },
+    {
+      "topic": "Balanced trees & heaps",
+      "kind": "mcq",
+      "question": "What is the root of a min-heap?",
+      "answer": "B. The smallest element",
+      "options": [
+        "The largest element",
+        "The smallest element",
+        "A random element",
+        "The median"
+      ]
+    },
+    {
+      "topic": "Graph traversal",
+      "kind": "vsa",
+      "question": "Define graph traversal.",
+      "answer": "Graph traversal visits the vertices of a graph systematically."
+    },
+    {
+      "topic": "Graph traversal",
+      "kind": "mcq",
+      "question": "Which data structure does breadth-first search use?",
+      "answer": "B. Queue",
+      "options": [
+        "Stack",
+        "Queue",
+        "Heap",
+        "Hash table"
+      ]
+    },
+    {
+      "topic": "Shortest paths & spanning trees",
+      "kind": "vsa",
+      "question": "Define a spanning tree.",
+      "answer": "A spanning tree connects all vertices of a connected graph without cycles."
+    },
+    {
+      "topic": "Shortest paths & spanning trees",
+      "kind": "mcq",
+      "question": "Which algorithm finds a minimum spanning tree?",
+      "answer": "A. Kruskal's algorithm",
+      "options": [
+        "Kruskal's algorithm",
+        "Binary search",
+        "Merge sort",
+        "Linear search"
+      ]
+    },
+    {
+      "topic": "Stacks & queues",
+      "kind": "short",
+      "question": "Explain push and pop operations on a stack.",
+      "answer": "Push adds an element to the top of the stack. Pop removes and returns the top element. Both operations take constant time."
+    },
+    {
+      "topic": "Sorting algorithms",
+      "kind": "long",
+      "question": "Explain merge sort and analyse its time complexity.",
+      "answer": "Merge sort splits the input into halves, recursively sorts each half, and merges the sorted halves. It takes O(n log n) time and O(n) auxiliary space."
+    },
+    {
+      "topic": "Searching & hashing",
+      "kind": "long",
+      "question": "Explain binary search and the conditions required to use it.",
+      "answer": "Binary search requires sorted data with indexed access. It compares the target with the middle element and discards half of the remaining range, giving O(log n) time."
+    }
+  ],
+  "formulas": [
+    {
+      "topic": "Binary trees & BST",
+      "formula": "Maximum nodes at level l = 2^l (root at level 0)",
+      "explanation": "Each level can contain twice as many nodes as the previous level.",
+      "trap": "Check whether the question numbers the root as level 0 or level 1."
+    },
+    {
+      "topic": "Shortest paths & spanning trees",
+      "formula": "A tree with V vertices has V - 1 edges.",
+      "explanation": "This holds for every spanning tree."
+    },
+    {
+      "topic": "Sorting algorithms",
+      "formula": "Merge sort: T(n) = 2T(n/2) + O(n) = O(n log n)",
+      "explanation": "There are log n levels, and each level takes linear time."
+    }
+  ]
+}

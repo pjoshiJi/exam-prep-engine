@@ -1,0 +1,4 @@
+1. Implement a stack using an array.
+2. Trace breadth-first search on a graph.
+3. Compare merge sort and quick sort.
+4. Explain SQL join operations.

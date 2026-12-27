@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exam Prep Engine</title>
+<style>
+  :root { --paper:#fbfaf7; --ink:#2d3142; --muted:#6b7080; --rule:#d9d6cf; --accent:#bf4520;
+          --serif:'IBM Plex Serif', Georgia, serif; --sans:Geist, system-ui, sans-serif; --mono:'Geist Mono', ui-monospace, monospace; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.5 var(--sans); }
+  main { max-width:760px; margin:0 auto; padding:56px 24px 80px; }
+  h1 { font:500 36px/1.1 var(--serif); margin:0 0 32px; }
+  label { display:block; font:500 12px var(--mono); letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin:24px 0 8px; }
+  .drop { border:1px dashed var(--rule); border-radius:6px; padding:32px; text-align:center; cursor:pointer; background:#fff; }
+  .drop.on { border-color:var(--accent); }
+  input[type=file] { font:14px var(--sans); }
+  select { font:14px var(--sans); padding:6px 8px; border:1px solid var(--rule); border-radius:4px; background:#fff; color:var(--ink); }
+  button { margin-top:32px; font:600 15px var(--sans); background:var(--ink); color:#fff; border:0; border-radius:4px; padding:12px 24px; cursor:pointer; }
+  button:disabled { opacity:.5; cursor:default; }
+  pre { background:#fff; border:1px solid var(--rule); border-radius:6px; padding:16px; font:12px/1.6 var(--mono); max-height:260px; overflow:auto; white-space:pre-wrap; }
+  table { width:100%; border-collapse:collapse; font-size:14px; margin-top:16px; }
+  th { text-align:left; border-bottom:1.2px solid var(--ink); padding:6px 4px; }
+  td { border-bottom:1px solid var(--rule); padding:6px 4px; }
+  td.n { font-family:var(--mono); }
+  ul.files { padding-left:18px; } a { color:var(--accent); }
+  img { max-width:100%; border:1px solid var(--rule); margin-top:16px; }
+  .hint { font-size:13px; color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Exam Prep Engine</h1>
+
+  <label>Past exam papers (PDF, DOCX, PPTX, TXT, images)</label>
+  <div class="drop" id="drop">Drop files here or click to choose
+    <input id="papers" type="file" accept=".pdf,.docx,.pptx,.txt,.md,.png,.jpg,.jpeg,.webp,.tif,.tiff,.bmp" multiple hidden>
+    <div class="hint" id="picked">Scanned papers are fine; image pages are OCR'd.</div>
+  </div>
+
+  <label>Syllabus</label>
+  <select id="config"></select>
+  <label><input id="v2" type="checkbox" checked> Use updated university pipeline</label><br>
+  <span class="hint">or upload your own JSON:</span> <input id="syllabus" type="file" accept=".json">
+
+  <label>Paper labels and dates (optional papers.json)</label>
+  <input id="meta" type="file" accept=".json">
+
+  <button id="go">Run analysis</button>
+
+  <section id="result" hidden>
+    <label>Progress</label>
+    <pre id="log"></pre>
+    <div id="out"></div>
+  </section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const drop = $('drop'), papers = $('papers');
+fetch('/api/configs').then(r => r.json()).then(list => {
+  for (const c of list) { const o = document.createElement('option'); o.textContent = c; $('config').append(o); }
+});
+drop.onclick = () => papers.click();
+drop.ondragover = e => { e.preventDefault(); drop.classList.add('on'); };
+drop.ondragleave = () => drop.classList.remove('on');
+drop.ondrop = e => { e.preventDefault(); drop.classList.remove('on'); papers.files = e.dataTransfer.files; show(); };
+papers.onchange = show;
+function show() { $('picked').textContent = papers.files.length + ' file(s) selected'; }
+
+$('go').onclick = async () => {
+  if (!papers.files.length) { alert('Choose at least one PDF'); return; }
+  const fd = new FormData();
+  for (const f of papers.files) fd.append('papers', f);
+  if ($('syllabus').files[0]) fd.append('syllabus', $('syllabus').files[0]);
+  if ($('meta').files[0]) fd.append('papers_meta', $('meta').files[0]);
+  fd.append('config_name', $('config').value);
+  fd.append('v2', $('v2').checked ? 'true' : 'false');
+  $('go').disabled = true; $('result').hidden = false; $('out').innerHTML = ''; $('log').textContent = 'Uploading…';
+  const r = await fetch('/api/run', { method: 'POST', body: fd });
+  if (!r.ok) { $('log').textContent = await r.text(); $('go').disabled = false; return; }
+  const { job_id } = await r.json();
+  poll(job_id);
+};
+
+async function poll(id) {
+  const j = await (await fetch('/api/jobs/' + id)).json();
+  $('log').textContent = j.log.join('\n'); $('log').scrollTop = 1e9;
+  if (j.status === 'running') return setTimeout(() => poll(id), 2000);
+  $('go').disabled = false;
+  if (j.status !== 'done') return;
+  const base = `/api/jobs/${id}/files/`;
+  let h = '<label>Most likely topics</label><table><tr><th>#</th><th>Topic</th><th>Probability</th><th>Expected marks</th></tr>';
+  j.top.forEach((t, i) => h += `<tr><td class="n">${i + 1}</td><td${i < 2 ? ' style="color:var(--accent)"' : ''}>${t.topic}</td><td class="n">${t.probability.toFixed(2)}</td><td class="n">${t.expected_marks_next}</td></tr>`);
+  h += '</table><label>Downloads</label><ul class="files">';
+  for (const [k, f] of Object.entries(j.files)) h += `<li><a href="${base}${f}">${f}</a></li>`;
+  h += '</ul>';
+  if (j.files['chart_topic-probability']) h += `<img src="${base}${j.files['chart_topic-probability']}" alt="Topic probability chart">`;
+  $('out').innerHTML = h;
+}
+</script>
+</body>
+</html>

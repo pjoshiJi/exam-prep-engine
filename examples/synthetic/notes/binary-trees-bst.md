@@ -1,0 +1,1 @@
+Each node in a binary tree has at most two children. In a binary search tree, keys in the left subtree are smaller than the node's key and keys in the right subtree are larger. Searching, inserting and deleting are fast when the tree is balanced, but can become slow when it is unbalanced.

@@ -1,0 +1,1 @@
+Balanced search trees keep their height small so that operations remain efficient. An AVL tree uses rotations to restore balance after insertions or deletions. A heap is a complete binary tree used to implement priority queues: its root contains the smallest element in a min-heap or the largest in a max-heap.

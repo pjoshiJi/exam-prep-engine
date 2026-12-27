@@ -1,0 +1,1 @@
+Linear search checks elements one by one and works on unsorted data. Binary search needs sorted data and halves the search range at every step. A hash table uses a hash function to choose where to store a key. When two keys map to the same location, chaining or open addressing resolves the collision.

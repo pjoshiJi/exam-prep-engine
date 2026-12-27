@@ -1,0 +1,88 @@
+<svg viewBox="0 0 960 272" xmlns="http://www.w3.org/2000/svg" width="960" height="272" role="img" aria-labelledby="architecture-title architecture-desc">
+  <title id="architecture-title">Exam Prep Engine pipeline</title>
+  <desc id="architecture-desc">Uploaded exam PDFs are extracted with OCR, parsed into questions, embedded with MiniLM-L6-v2 and keyword-checked, scored by a four-factor probability model, and turned into charts, a prep kit and a mock paper.</desc>
+  <style>  .t { font: 600 13px 'Geist', system-ui, sans-serif; fill: #2d3142; text-anchor: middle; }
+  .s { font: 400 10px 'Geist Mono', ui-monospace, monospace; fill: #6b7080; text-anchor: middle; }
+  .tag { font: 600 8px 'Geist Mono', ui-monospace, monospace; fill: #2d3142; letter-spacing: 0.08em; }
+  .num { font: 600 10px 'Geist Mono', ui-monospace, monospace; fill: #6b7080; text-anchor: middle; letter-spacing: 0.1em; }
+  .acc { fill: #bf4520; }
+  .lg { font: 400 11px 'Geist', system-ui, sans-serif; fill: #6b7080; }
+  .lgl { font: 500 9px 'Geist Mono', ui-monospace, monospace; fill: #6b7080; letter-spacing: 0.12em; }</style><defs>
+    <marker id="arr-muted" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#6b7080"/></marker>
+      </defs>
+  <rect width="960" height="272" fill="#fbfaf7"/>
+
+  <!-- step numbers -->
+  <text x="88" y="52" class="num">01 · INPUT</text>
+  <text x="244" y="52" class="num">02 · EXTRACT</text>
+  <text x="400" y="52" class="num">03 · PARSE</text>
+  <text x="556" y="52" class="num">04 · EMBED</text>
+  <text x="712" y="52" class="num">05 · SCORE</text>
+  <text x="868" y="52" class="num">06 · OUTPUT</text>
+  <line x1="24" y1="64" x2="936" y2="64" stroke="rgba(45,49,66,0.12)"/>
+
+  <!-- connectors first -->
+  <path d="M152 124 H174" fill="none" stroke="#6b7080" stroke-width="1.2" marker-end="url(#arr-muted)"/>
+  <path d="M308 124 H330" fill="none" stroke="#6b7080" stroke-width="1.2" marker-end="url(#arr-muted)"/>
+  <path d="M464 124 H486" fill="none" stroke="#6b7080" stroke-width="1.2" marker-end="url(#arr-muted)"/>
+  <path d="M620 124 H642" fill="none" stroke="#6b7080" stroke-width="1.2" marker-end="url(#arr-muted)"/>
+  <path d="M776 124 H798" fill="none" stroke="#6b7080" stroke-width="1.2" marker-end="url(#arr-muted)"/>
+
+  <!-- 01 upload -->
+  <rect x="24" y="80" width="128" height="88" rx="6" fill="#ffffff" stroke="rgba(45,49,66,0.30)" stroke-dasharray="4,3"/>
+  <rect x="30" y="86" width="36" height="13" rx="2" fill="rgba(45,49,66,0.10)"/><text x="34" y="95.5" class="tag">USER</text>
+  <text x="88" y="114" class="t">Upload</text>
+  <text x="88" y="130" class="t">exam PDFs</text>
+  <text x="88" y="146" class="s">past papers</text>
+  <text x="88" y="160" class="s">+ syllabus.json</text>
+
+  <!-- 02 extract -->
+  <rect x="180" y="80" width="128" height="88" rx="6" fill="#ffffff" stroke="rgba(45,49,66,0.30)"/>
+  <rect x="186" y="86" width="32" height="13" rx="2" fill="rgba(45,49,66,0.10)"/><text x="190" y="95.5" class="tag">OCR</text>
+  <text x="244" y="114" class="t">OCR &amp; text</text>
+  <text x="244" y="130" class="t">extract</text>
+  <text x="244" y="146" class="s">pdftotext, then</text>
+  <text x="244" y="160" class="s">Tesseract fallback</text>
+
+  <!-- 03 parse -->
+  <rect x="336" y="80" width="128" height="88" rx="6" fill="#ffffff" stroke="rgba(45,49,66,0.30)"/>
+  <rect x="342" y="86" width="48" height="13" rx="2" fill="rgba(45,49,66,0.10)"/><text x="346" y="95.5" class="tag">PARSER</text>
+  <text x="400" y="114" class="t">Question &amp;</text>
+  <text x="400" y="130" class="t">format parser</text>
+  <text x="400" y="146" class="s">MCQ · match · A–R</text>
+  <text x="400" y="160" class="s">arrange · passage</text>
+
+  <!-- 04 embed -->
+  <rect x="492" y="80" width="128" height="88" rx="6" fill="#ffffff" stroke="rgba(45,49,66,0.30)"/>
+  <rect x="498" y="86" width="60" height="13" rx="2" fill="rgba(45,49,66,0.10)"/><text x="502" y="95.5" class="tag">HF MODEL</text>
+  <text x="556" y="114" class="t">MiniLM-L6-v2</text>
+  <text x="556" y="130" class="t">+ keyword check</text>
+  <text x="556" y="146" class="s">unit vote · topic</text>
+  <text x="556" y="160" class="s">cosine + keywords</text>
+
+  <!-- 05 score (focal) -->
+  <rect x="648" y="80" width="128" height="88" rx="6" fill="rgba(191,69,32,0.07)" stroke="#bf4520" stroke-width="1.4"/>
+  <rect x="654" y="86" width="68" height="13" rx="2" fill="rgba(191,69,32,0.18)"/><text x="658" y="95.5" class="tag acc">BUILT HERE</text>
+  <text x="712" y="114" class="t">4-factor</text>
+  <text x="712" y="130" class="t">probability model</text>
+  <text x="712" y="146" class="s">.40 F · .25 M</text>
+  <text x="712" y="160" class="s">.10 C · .25 R</text>
+
+  <!-- 06 output -->
+  <rect x="804" y="80" width="132" height="88" rx="6" fill="#ffffff" stroke="rgba(45,49,66,0.30)"/>
+  <rect x="810" y="86" width="52" height="13" rx="2" fill="rgba(45,49,66,0.10)"/><text x="814" y="95.5" class="tag">OUTPUT</text>
+  <text x="870" y="114" class="t">Charts + Prep Kit</text>
+  <text x="870" y="130" class="t">&amp; Mock PDF</text>
+  <text x="870" y="146" class="s">Playwright</text>
+  <text x="870" y="160" class="s">→ Chromium PDF</text>
+
+  <!-- formula strip -->
+  <text x="936" y="200" class="s acc" style="text-anchor:end">P = 0.40 frequency + 0.25 marks + 0.10 coverage + 0.25 recency</text>
+
+  <!-- legend -->
+  <line x1="24" y1="228" x2="936" y2="228" stroke="rgba(45,49,66,0.12)"/>
+  <text x="24" y="252" class="lgl">LEGEND</text>
+  <line x1="88" y1="248" x2="116" y2="248" stroke="#6b7080" stroke-width="1.2" marker-end="url(#arr-muted)"/><text x="124" y="252" class="lg">Data handoff</text>
+  <rect x="232" y="241" width="24" height="14" rx="3" fill="#ffffff" stroke="rgba(45,49,66,0.30)" stroke-dasharray="4,3"/><text x="264" y="252" class="lg">User input</text>
+  <rect x="352" y="241" width="24" height="14" rx="3" fill="rgba(191,69,32,0.07)" stroke="#bf4520" stroke-width="1.4"/><text x="384" y="252" class="lg">Custom model built in this repo</text>
+</svg>

@@ -1,0 +1,308 @@
+{
+  "exam": "BCA Sem 1 - Software Engineering (BCA-C104), End-Semester",
+  "paper": "Theory, 60 marks",
+  "marks_per_question": 1,
+  "questions_per_paper": 26,
+  "units": {
+    "1": "Introduction, SDLC, software process, design types",
+    "2": "Agile, SRS, process models, metrics",
+    "3": "Software design, UML, cohesion/coupling, PERT/Gantt",
+    "4": "SQA, coding, testing, V&V",
+    "5": "Project management, SCM, maintenance, risk"
+  },
+  "topics": [
+    {
+      "unit": 1,
+      "name": "Software engineering: definition, need, importance",
+      "description": "what is software engineering need objectives importance of software evolving role layered technology",
+      "keywords": [
+        "software engineering",
+        "importance",
+        "need of",
+        "evolving role",
+        "layered"
+      ]
+    },
+    {
+      "unit": 1,
+      "name": "Software characteristics, components & applications",
+      "description": "characteristics of software does not wear out custom built attributes of good software maintainability portability reusability features of software code components applications",
+      "keywords": [
+        "characteristic",
+        "attribute",
+        "feature of software",
+        "wear",
+        "components",
+        "applications",
+        "portability"
+      ]
+    },
+    {
+      "unit": 1,
+      "name": "Software crisis & SE problems",
+      "description": "software crisis over budget late unreliable software engineering problems causes",
+      "keywords": [
+        "crisis",
+        "over budget",
+        "problem"
+      ]
+    },
+    {
+      "unit": 1,
+      "name": "SDLC phases & software process",
+      "description": "software development life cycle phases feasibility requirement design coding testing deployment maintenance need of life cycle models software process framework activities specification validation evolution",
+      "keywords": [
+        "sdlc",
+        "life cycle",
+        "software process",
+        "phases",
+        "process framework"
+      ]
+    },
+    {
+      "unit": 1,
+      "name": "Software architecture & design types (architectural, data, component, UI)",
+      "description": "software architecture architectural design data design component level design user interface design design phase what to how importance of design quality",
+      "keywords": [
+        "architectur",
+        "data design",
+        "component level",
+        "user interface",
+        "software design",
+        "design phase"
+      ]
+    },
+    {
+      "unit": 2,
+      "name": "Agile manifesto, Agile methods, XP & Scrum",
+      "description": "agile manifesto values principles agile methodology scrum sprint product owner scrum master extreme programming iterative incremental challenges in adopting agile",
+      "keywords": [
+        "agile",
+        "scrum",
+        "extreme programming",
+        "xp",
+        "sprint",
+        "manifesto"
+      ]
+    },
+    {
+      "unit": 2,
+      "name": "SRS, requirement analysis & feasibility",
+      "description": "software requirement specification SRS document characteristics principles requirement analysis gathering elicitation functional non functional requirement feasibility study report problem analysis",
+      "keywords": [
+        "srs",
+        "requirement",
+        "feasibility",
+        "specification",
+        "functional"
+      ]
+    },
+    {
+      "unit": 2,
+      "name": "Process models: waterfall, incremental, prototyping, spiral, RAD",
+      "description": "waterfall model incremental model prototyping model spiral model risk RAD build and fix model comparison of models",
+      "keywords": [
+        "waterfall",
+        "spiral",
+        "prototyp",
+        "incremental",
+        "rad",
+        "model"
+      ]
+    },
+    {
+      "unit": 2,
+      "name": "Metrics & measurement; role of management; monitoring & control",
+      "description": "software metrics measurement LOC function point size product process metrics role of management in software development monitoring and control",
+      "keywords": [
+        "metric",
+        "measure",
+        "management",
+        "loc",
+        "function point",
+        "monitoring"
+      ]
+    },
+    {
+      "unit": 3,
+      "name": "Design principles: partitioning, abstraction, modularity",
+      "description": "design principles problem partitioning abstraction modularity information hiding top down bottom up",
+      "keywords": [
+        "partition",
+        "abstraction",
+        "modular",
+        "design principle"
+      ]
+    },
+    {
+      "unit": 3,
+      "name": "Function-oriented vs object-oriented design; DFD",
+      "description": "structured approach function oriented design versus object oriented approach data flow diagram DFD levels data dictionary flowchart",
+      "keywords": [
+        "function-oriented",
+        "function oriented",
+        "object oriented",
+        "structured approach",
+        "dfd",
+        "data flow",
+        "flowchart",
+        "data dictionary"
+      ]
+    },
+    {
+      "unit": 3,
+      "name": "UML diagrams: class, use case, sequence, collaboration, state, activity, component, deployment",
+      "description": "UML modeling why modeling static and dynamic models class diagram use case diagram sequence collaboration interaction state chart activity implementation component deployment diagram extensibility stereotype note constraint",
+      "keywords": [
+        "uml",
+        "class diagram",
+        "use case",
+        "sequence",
+        "collaboration",
+        "state chart",
+        "activity",
+        "component",
+        "deployment",
+        "stereotype"
+      ]
+    },
+    {
+      "unit": 3,
+      "name": "E-R diagrams",
+      "description": "entity relationship diagram symbols entity attribute relationship weak entity primary key hospital management system",
+      "keywords": [
+        "e-r",
+        "er diagram",
+        "entity",
+        "relationship"
+      ]
+    },
+    {
+      "unit": 3,
+      "name": "Cohesion & coupling",
+      "description": "module cohesion types coincidental logical temporal procedural communicational sequential functional coupling types data stamp control external common content high cohesion low coupling",
+      "keywords": [
+        "cohesion",
+        "coupling",
+        "coupled",
+        "cohesive"
+      ]
+    },
+    {
+      "unit": 3,
+      "name": "PERT & Gantt charts; project scheduling",
+      "description": "PERT chart critical path beta distribution optimistic pessimistic most likely time Gantt chart bar chart project monitoring scheduling",
+      "keywords": [
+        "pert",
+        "gantt",
+        "schedul",
+        "critical path"
+      ]
+    },
+    {
+      "unit": 4,
+      "name": "Software quality assurance (SQA)",
+      "description": "software quality assurance SQA tasks goals metrics quality management audits reviews standards factors affecting quality",
+      "keywords": [
+        "sqa",
+        "quality assurance",
+        "quality management",
+        "quality"
+      ]
+    },
+    {
+      "unit": 4,
+      "name": "Coding: structured programming, standards, code review, documentation",
+      "description": "coding programming top down bottom up structured programming information hiding programming style coding standards guidelines code review walkthrough inspection documentation translating task into commands",
+      "keywords": [
+        "coding",
+        "programming",
+        "code review",
+        "documentation",
+        "standard"
+      ]
+    },
+    {
+      "unit": 4,
+      "name": "Testing levels & types (unit, integration, system, alpha/beta, acceptance)",
+      "description": "testing principles levels of testing unit testing integration testing system testing acceptance alpha beta testing test plan test case specification test document types of testing debugging",
+      "keywords": [
+        "testing",
+        "test case",
+        "test plan",
+        "unit test",
+        "integration",
+        "alpha",
+        "beta",
+        "acceptance",
+        "debug"
+      ]
+    },
+    {
+      "unit": 4,
+      "name": "Black-box vs white-box testing",
+      "description": "functional testing black box boundary value analysis equivalence partitioning structural testing white box path coverage cyclomatic",
+      "keywords": [
+        "black box",
+        "white box",
+        "boundary value",
+        "functional testing",
+        "structural"
+      ]
+    },
+    {
+      "unit": 4,
+      "name": "Verification & validation; reliability",
+      "description": "verification and validation V&V reliability assessment software testing strategies",
+      "keywords": [
+        "verification",
+        "validation",
+        "reliability"
+      ]
+    },
+    {
+      "unit": 5,
+      "name": "Management spectrum (4 Ps); cost estimation; staffing",
+      "description": "management spectrum people product process project cost estimation COCOMO staffing factors affecting organizational performance",
+      "keywords": [
+        "management spectrum",
+        "people",
+        "cost estimation",
+        "cocomo",
+        "staffing",
+        "estimate"
+      ]
+    },
+    {
+      "unit": 5,
+      "name": "Software configuration management (SCM)",
+      "description": "software configuration management SCM process identification of objects version control change control configuration audit status reporting baseline",
+      "keywords": [
+        "configuration",
+        "scm",
+        "version control",
+        "change control",
+        "baseline"
+      ]
+    },
+    {
+      "unit": 5,
+      "name": "Maintenance (structured vs unstructured)",
+      "description": "software maintenance structured unstructured maintenance is costlier corrective adaptive perfective preventive",
+      "keywords": [
+        "maintenance",
+        "maintain"
+      ]
+    },
+    {
+      "unit": 5,
+      "name": "Risk management & project monitoring",
+      "description": "risk management identification analysis projection mitigation RMMM project monitoring highest risk",
+      "keywords": [
+        "risk",
+        "rmmm",
+        "mitigation"
+      ]
+    }
+  ]
+}

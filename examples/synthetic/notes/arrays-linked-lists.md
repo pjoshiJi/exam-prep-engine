@@ -1,0 +1,1 @@
+An array stores elements next to each other in memory, so reading an element by its index takes constant time. A linked list stores elements in separate nodes connected by links. Inserting or removing a linked-list node is cheap when you already know its position, but finding that position may require walking through the list.
