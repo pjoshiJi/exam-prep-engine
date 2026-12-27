@@ -127,6 +127,37 @@ def suggest(questions: list[dict], materials: dict[str, str], embedder) -> dict:
     return {"method": "automatic_suggestions", "questions": rows}
 
 
+def benchmark_summary(path: Path | None = None) -> str:
+    """Print the recorded post-exam comparisons without rerunning the pipeline."""
+    path = path or Path(__file__).resolve().parent / "benchmarks" / "live_exams.json"
+    papers = json.loads(Path(path).read_text())["papers"]
+    lines = [
+        "Uttaranchal University, BCA Semester 1, December 2026",
+        "",
+        f"{'Exam':<32} {'Questions':<25} {'Marks':<10} Notes",
+        "-" * 94,
+    ]
+    for paper in papers:
+        if "direct_matches" in paper:
+            count = paper["direct_matches"]
+            pct = paper["direct_percent"]
+            questions = f"{count}/{paper['total_questions']} ({pct:g}%) direct"
+            marks = paper["strict_direct_only_marks"]
+            total = paper.get("evaluated_marks", paper["total_marks"])
+            partial = paper.get("partial_matches", paper.get("briefly_covered_questions", 0))
+            notes = f"{partial} partial" if partial else "No partial matches"
+            if paper["exam"] == "English Communication":
+                notes += "; Q2-Q5 only"
+        else:
+            questions = f"{paper['covered_questions']}/{paper['total_questions']} ({paper['covered_percent']:g}%) covered"
+            marks = paper["covered_marks"]
+            total = paper["total_marks"]
+            notes = "Full notes"
+        lines.append(f"{paper['exam']:<32} {questions:<25} {str(marks) + '/' + str(total):<10} {notes}")
+    lines += ["", "Coverage of study material prepared before each exam, not exam grades."]
+    return "\n".join(lines)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--reviewed", type=Path, help="JSON containing reviewed question-by-question labels")
@@ -134,7 +165,13 @@ def main():
     ap.add_argument("--syllabus", type=Path, help="syllabus JSON used to parse the actual paper")
     ap.add_argument("--material", type=Path, nargs="+", help="study material prepared before the exam")
     ap.add_argument("--out", type=Path, default=Path("output/evaluation"))
+    ap.add_argument("--all", action="store_true", help="print the recorded summary of all four university exams")
     a = ap.parse_args()
+    if a.all:
+        if a.reviewed or a.paper or a.syllabus or a.material:
+            ap.error("--all cannot be combined with --reviewed, --paper, --syllabus or --material")
+        print(benchmark_summary())
+        return
     if a.reviewed:
         report = summarize(json.loads(a.reviewed.read_text()))
     else:
