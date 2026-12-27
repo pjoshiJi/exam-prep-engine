@@ -1,0 +1,269 @@
+{
+  "exam": "Elementary Mathematics",
+  "course_code": "BCA-105-MD1",
+  "university": "Uttaranchal University",
+  "programme": "BCA Semester 1",
+  "date": "2026-12-26",
+  "scope": "Complete paper: 26 questions, 60 marks.",
+  "compared_with": [
+    "Exam Prep Kit",
+    "Priority Questions",
+    "Predicted Mock Paper",
+    "Formula Sheet"
+  ],
+  "pre_exam_sources": [
+    {
+      "document": "Exam Prep Kit",
+      "prepared_at": "2026-12-25T11:21+05:30",
+      "sha256": "4ad02713aeb9b4dd1f60a01bbef9298d4270cfbb77086e9be63f61db04cad6b2"
+    },
+    {
+      "document": "Priority Questions",
+      "prepared_at": "2026-12-25T11:14+05:30",
+      "sha256": "9dace82b8c5c985b1e0ac6fdba82a25e788dbabcfa9ef1acd3f8bdf8b10d9517"
+    },
+    {
+      "document": "Predicted Mock Paper",
+      "prepared_at": "2026-12-25T11:22+05:30",
+      "sha256": "2b4baaeb99e5736c48c7c9beeaf29308e15be795d98beb6406950009de0d4adb"
+    },
+    {
+      "document": "Formula Sheet",
+      "prepared_at": "2026-12-26T08:22+05:30",
+      "sha256": "eb30dd6d51e89dc926646ab8375f3720b8a85eeb2c11590ef7749f5943d84edc"
+    }
+  ],
+  "classification": {
+    "direct": "The prepared material directly covers the same question, definition, formula, method or topic, with enough content to answer the question.",
+    "partial": "The prepared material covers a related concept or only part of what the question asks.",
+    "missed": "The prepared material does not cover the question."
+  },
+  "sections": [
+    {
+      "id": "Q1(A)",
+      "title": "Very short answers",
+      "marks": 1,
+      "attempt": 6,
+      "questions": [
+        {
+          "id": "Q1(A)(a)",
+          "topic": "Mode of a small data set",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 16 and p. 20: defines the mode as the most frequent value and solves an ungrouped example."
+        },
+        {
+          "id": "Q1(A)(b)",
+          "topic": "Equal matrices",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 9: defines equality of matrices by identical order and identical corresponding entries."
+        },
+        {
+          "id": "Q1(A)(c)",
+          "topic": "Probability of tails on a single coin toss",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 13: gives the single-coin sample space and the classical probability formula. Priority Questions, Q15: states that head and tail each have probability 1/2."
+        },
+        {
+          "id": "Q1(A)(d)",
+          "topic": "Finite and infinite sets",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 6: defines finite and infinite sets with examples."
+        },
+        {
+          "id": "Q1(A)(e)",
+          "topic": "Mutually exclusive events",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 13 and p. 22: defines mutually exclusive events and gives the same one-mark question."
+        },
+        {
+          "id": "Q1(A)(f)",
+          "topic": "Relationship between mean, median and mode",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 16 and p. 22; Predicted Mock Paper, Q1(A)(f): gives the empirical relationship between the three measures.",
+          "same_question_and_data": true
+        }
+      ]
+    },
+    {
+      "id": "Q1(B)",
+      "title": "Multiple choice questions",
+      "marks": 1,
+      "attempt": 6,
+      "questions": [
+        {
+          "id": "Q1(B)(1)",
+          "topic": "Universal set",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 6: defines the universal set as the set containing all elements under discussion."
+        },
+        {
+          "id": "Q1(B)(2)",
+          "topic": "Size of a Cartesian product",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 7 and p. 22: gives the product formula for the number of ordered pairs."
+        },
+        {
+          "id": "Q1(B)(3)",
+          "topic": "Mean of ungrouped data",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 23, rapid-revision item 30: solves the same mean calculation with the same data.",
+          "same_question_and_data": true
+        },
+        {
+          "id": "Q1(B)(4)",
+          "topic": "Median of ungrouped data",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 16: gives the sorted-middle-value method for odd and even counts. Predicted Mock Paper, Q2(e): solves another ungrouped median."
+        },
+        {
+          "id": "Q1(B)(5)",
+          "topic": "Probability for a single die roll",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 13: gives the six outcomes of a die and the ratio of favourable outcomes to total outcomes."
+        },
+        {
+          "id": "Q1(B)(6)",
+          "topic": "Domain and range of a relation",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 7 and p. 19: defines domain and range and solves relations given as lists of ordered pairs."
+        }
+      ]
+    },
+    {
+      "id": "Q2",
+      "title": "Short answers",
+      "marks": 3,
+      "attempt": 4,
+      "questions": [
+        {
+          "id": "Q2(a)",
+          "topic": "Bayes' theorem",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 14 and p. 20: explains Bayes' theorem, states its formula and works through examples."
+        },
+        {
+          "id": "Q2(b)",
+          "topic": "Unknown entry in a symmetric matrix",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 9: defines a symmetric matrix as equal to its transpose, which equates mirrored entries. No separate worked problem solves for an unknown entry."
+        },
+        {
+          "id": "Q2(c)",
+          "topic": "Overlap between two groups of students",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 7 and p. 21: gives inclusion-exclusion and solves the same overlap problem with the same numbers.",
+          "same_question_and_data": true
+        },
+        {
+          "id": "Q2(d)",
+          "topic": "Venn diagram of the complement of a union",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 6-7: draws the Venn diagram for the complement of a union and gives De Morgan's laws."
+        },
+        {
+          "id": "Q2(e)",
+          "topic": "Lower triangular, nilpotent and identity matrices",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 9-10: defines all three matrix types and gives an example of each."
+        }
+      ]
+    },
+    {
+      "id": "Q3",
+      "title": "Long answers",
+      "marks": 6,
+      "attempt": 2,
+      "questions": [
+        {
+          "id": "Q3(a)",
+          "topic": "Variance and standard deviation of distances",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 17-18 and p. 20: solves variance and standard deviation for five distances using the same method."
+        },
+        {
+          "id": "Q3(b)",
+          "topic": "Median of a discrete frequency distribution",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 16-17, worked example 4.1: solves a discrete frequency median using cumulative frequencies."
+        },
+        {
+          "id": "Q3(c)",
+          "topic": "Inverse of a 2x2 matrix and verification",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 20; Predicted Mock Paper, Q4(b): finds the inverse of the same matrix and verifies the product is the identity.",
+          "same_question_and_data": true
+        }
+      ]
+    },
+    {
+      "id": "Q4",
+      "title": "Long answers",
+      "marks": 6,
+      "attempt": 2,
+      "questions": [
+        {
+          "id": "Q4(a)",
+          "topic": "Transpose and product of a matrix with its transpose",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 10 and p. 20: explains transposes and solves another problem asking for both the transpose and the product with the transpose."
+        },
+        {
+          "id": "Q4(b)",
+          "topic": "Checking an equivalence relation",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 7-8 and p. 19: defines equivalence relations and checks a listed finite relation for reflexivity, symmetry and transitivity."
+        },
+        {
+          "id": "Q4(c)",
+          "topic": "Mean of grouped height data",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 16-17 and p. 20: calculates the mean of grouped height data using class midpoints."
+        }
+      ]
+    },
+    {
+      "id": "Q5",
+      "title": "Long answers",
+      "marks": 6,
+      "attempt": 2,
+      "questions": [
+        {
+          "id": "Q5(a)",
+          "topic": "Inverse of a 3x3 matrix",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 20, question-bank item 27: solves the inverse of the same 3x3 matrix.",
+          "same_question_and_data": true
+        },
+        {
+          "id": "Q5(b)",
+          "topic": "Conditional probability without replacement",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 21, question-bank item 55; Predicted Mock Paper, Q2(d): solves the same conditional-probability problem with the same data.",
+          "same_question_and_data": true
+        },
+        {
+          "id": "Q5(c)",
+          "topic": "Set operations and complements",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 6-7 and p. 19: works through union, intersection, differences and complements on given sets."
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "total_questions": 26,
+    "direct_matches": 26,
+    "direct_percent": 100.0,
+    "partial_matches": 0,
+    "missed_questions": 0,
+    "covered_questions": 26,
+    "covered_percent": 100.0,
+    "strict_direct_only_marks": 60,
+    "evaluated_marks": 60,
+    "strict_direct_only_marks_percent": 100.0,
+    "marks_including_partial": 60,
+    "marks_including_partial_percent": 100.0,
+    "exam_total_marks": 60
+  },
+  "exact_match_note": "Six questions appeared before the exam with the same question and, for numerical problems, the same data. The remaining direct matches use the same definition, formula or method, often with different data."
+}

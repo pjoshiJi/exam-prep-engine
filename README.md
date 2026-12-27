@@ -2,16 +2,22 @@
 
 **Turn past exam papers and a syllabus into a complete, prioritized study pack.** Exam Prep Engine extracts questions from digital documents and scans, maps them to syllabus topics with sentence embeddings, and ranks topics using historical frequency, marks, syllabus coverage and recency. It generates a full-syllabus prep kit, priority questions, rapid-revision material and a mock paper that follows the current exam format.
 
+Used to prepare for four real Uttaranchal University BCA Semester 1 end-semester exams in December 2026.
+
 Runs locally from the command line or through a web uploader. No hosted LLM API is required.
 
-## Real-World Benchmark: 2 Live Exam Papers
+## Real-World Benchmark: 4 Live Uttaranchal University Exam Papers
 
-After two university exams in December 2026, the actual papers were compared with the study material prepared before each exam.
+Exam Prep Engine was used to prepare for real **Uttaranchal University** BCA Semester 1 end-semester exams in December 2026. After each exam, the actual question paper was compared with the study material prepared beforehand. The four papers below are from that use.
 
 | Live exam paper | Question match | Marks covered using internal choices |
 |---|---|---|
 | **Digital Productivity Tools** — 17 Dec 2026 | **26/26 (100%)** covered by the full notes | **60/60 (100%)** |
+| **English Communication (BCA-103)** — 22 Dec 2026, Q2–Q5 only | **12/14 (85.7%)** direct matches; 2/14 partial | **36/42 (85.7%)** from direct matches only; **42/42** including partial matches |
 | **Software Engineering** — 24 Dec 2026 | **22/26 (84.6%)** direct matches; the other 4 briefly covered | **54/60 (90%)** as originally reported; **53/60 (88.3%)** from direct matches only |
+| **Elementary Mathematics (BCA-105-MD1)** — 26 Dec 2026 | **26/26 (100%)** direct matches | **60/60 (100%)** |
+
+English Communication pages 1–3 (Section A, Q1) were not photographed. Only Q2–Q5 were evaluated: 14 questions. As printed, Q2 asks for any two of five 3-mark questions, worth 6 marks. Q3, Q4 and Q5 are worth 12 marks each, so the photographed sections total **42 marks**.
 
 ### Digital Productivity Tools
 
@@ -30,6 +36,18 @@ The full notes covered every question. The 17-question predicted mock paper alon
 
 The table shows the recorded examples, which account for 11 of the 12 reported mock matches. Two one-mark questions were only lightly covered in the notes.
 
+### English Communication
+
+| Section | Direct matches | Partial matches | Direct-only marks with choices |
+|---|---:|---:|---:|
+| Q2 Short answers | 5/5 | 0 | 6/6 |
+| Q3 Long answers | 3/3 | 0 | 12/12 |
+| Q4 Long answers | 3/3 | 0 | 12/12 |
+| Q5 Long answers | 1/3 | 2 | 6/12 |
+| **Total** | **12/14** | **2** | **36/42** |
+
+The two partial matches were a formal letter requesting leave (the kit taught the formal-letter format but had no leave-request sample) and a detailed comparison of meetings and conferences (the kit compared them only briefly). See the [question-by-question English Communication record](benchmarks/english_communication_2026-12-22.json).
+
 ### Software Engineering
 
 | Section | Direct matches | Briefly covered |
@@ -44,7 +62,21 @@ The table shows the recorded examples, which account for 11 of the 12 reported m
 
 The original marks report counted all six Q1(A) items as covered, including one brief mention. Counting only direct matches gives 53/60 instead of 54/60.
 
-These are two case studies from one student. They measure coverage of prepared study material, not exam grades, and they record the historical comparisons rather than a rerun of the consolidated v2 pipeline. See the [full benchmark report](benchmarks/README.md) and [sanitized JSON](benchmarks/live_exams.json).
+### Elementary Mathematics
+
+| Section | Direct matches | Partial matches | Direct-only marks with choices |
+|---|---:|---:|---:|
+| Q1(A) Very short answers | 6/6 | 0 | 6/6 |
+| Q1(B) Multiple choice questions | 6/6 | 0 | 6/6 |
+| Q2 Short answers | 5/5 | 0 | 12/12 |
+| Q3 Long answers | 3/3 | 0 | 12/12 |
+| Q4 Long answers | 3/3 | 0 | 12/12 |
+| Q5 Long answers | 3/3 | 0 | 12/12 |
+| **Total** | **26/26** | **0** | **60/60** |
+
+Six questions were already present as the same question, with the same data for numerical problems. The other 20 were covered by the same definitions, formulas or methods. See the [question-by-question Elementary Mathematics record](benchmarks/elementary_mathematics_2026-12-26.json).
+
+These are four case studies from one student at Uttaranchal University. They measure coverage of prepared study material, not exam grades, and they compare against material prepared before each exam rather than a rerun of the consolidated v2 pipeline. See the [full benchmark report](benchmarks/README.md) and [sanitized JSON](benchmarks/live_exams.json).
 
 ## Architecture
 
@@ -249,7 +281,7 @@ app.py                 FastAPI web uploader
 src/                   Extraction, parsing, scoring and document generation
 config/                Syllabi and exam blueprints
 examples/synthetic/    Self-contained synthetic demonstration
-benchmarks/            Sanitized results from two live exams
+benchmarks/            Sanitized results from four live exams
 tests/                 Unit and integration tests
 web/                   Web interface
 ```

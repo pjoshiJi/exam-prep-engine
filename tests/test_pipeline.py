@@ -180,8 +180,29 @@ class EvaluationTests(unittest.TestCase):
         self.assertEqual((r["direct"], r["partial"], r["total_questions"]), (22, 4, 26))
         self.assertEqual((r["covered_marks"], r["attemptable_marks"]), (53, 60))
         summary = load(ROOT / "benchmarks" / "live_exams.json")
-        self.assertEqual(summary["papers"][0]["covered_questions"], 26)
-        self.assertEqual(summary["papers"][1]["reported_covered_marks"], 54)
+        papers = {p["exam"]: p for p in summary["papers"]}
+        self.assertEqual(papers["Digital Productivity Tools"]["covered_questions"], 26)
+        self.assertEqual(papers["Software Engineering"]["reported_covered_marks"], 54)
+
+    def test_recorded_additional_live_exam_benchmarks(self):
+        summary = load(ROOT / "benchmarks" / "live_exams.json")
+        papers = {p["exam"]: p for p in summary["papers"]}
+        self.assertEqual(len(papers), 4)
+        expected = {
+            "English Communication": ("english_communication_2026-12-22.json", (12, 2, 0, 14), (36, 42)),
+            "Elementary Mathematics": ("elementary_mathematics_2026-12-26.json", (26, 0, 0, 26), (60, 60)),
+        }
+        for exam, (filename, counts, marks) in expected.items():
+            with self.subTest(exam=exam):
+                data = load(ROOT / "benchmarks" / filename)
+                r = evaluate.summarize(data)
+                self.assertEqual((r["direct"], r["partial"], r["missed"], r["total_questions"]), counts)
+                self.assertEqual((r["covered_marks"], r["attemptable_marks"]), marks)
+                self.assertEqual(papers[exam]["direct_matches"], r["direct"])
+                self.assertEqual(papers[exam]["strict_direct_only_marks"], r["covered_marks"])
+                self.assertEqual(papers[exam]["evaluated_marks"], r["attemptable_marks"])
+                for source in data["pre_exam_sources"]:
+                    self.assertLessEqual(source["prepared_at"][:10], data["date"])
 
     def test_invalid_review_label(self):
         data = {"sections": [{"id": "Q1", "marks": 1, "questions": [{"id": "1", "status": "unknown"}]}]}

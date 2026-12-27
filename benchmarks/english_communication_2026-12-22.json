@@ -1,0 +1,169 @@
+{
+  "exam": "English Communication",
+  "course_code": "BCA-103",
+  "university": "Uttaranchal University",
+  "programme": "BCA Semester 1",
+  "date": "2026-12-22",
+  "scope": "Partial paper: pages 4-5, Q2-Q5, 14 questions. Pages 1-3, including Section A Q1, were not photographed.",
+  "compared_with": [
+    "Exam Prep Kit",
+    "Complete Exam Notes",
+    "Predicted Mock Paper"
+  ],
+  "pre_exam_sources": [
+    {
+      "document": "Exam Prep Kit",
+      "prepared_at": "2026-12-21T01:41+05:30",
+      "sha256": "f7c0c4179ee3c59fc17923c40746d4fb35ae24398bd4a74f02f9e6301674cb5d"
+    },
+    {
+      "document": "Complete Exam Notes",
+      "prepared_at": "2026-12-21T01:41+05:30",
+      "sha256": "719c9210d1af4b3138c7f051e851186d2e20a59b4cd9199bdd022b4c1fe5ed6c"
+    },
+    {
+      "document": "Predicted Mock Paper",
+      "prepared_at": "2026-12-21T01:43+05:30",
+      "sha256": "5030c142e3eee412af34bcaea5216f2e39ab3f088a9464283d207c36f10d4443"
+    }
+  ],
+  "classification": {
+    "direct": "The prepared material directly covers the same question, definition, formula, method or topic, with enough content to answer the question.",
+    "partial": "The prepared material covers a related concept or only part of what the question asks.",
+    "missed": "The prepared material does not cover the question."
+  },
+  "sections": [
+    {
+      "id": "Q2",
+      "title": "Short answers",
+      "marks": 3,
+      "attempt": 2,
+      "questions": [
+        {
+          "id": "Q2(a)",
+          "topic": "Definition and importance of communication",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 8 and p. 11: defines communication and lists its importance. The importance points are general rather than a separate list about daily life."
+        },
+        {
+          "id": "Q2(b)",
+          "topic": "Barriers to effective communication",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 11-12 and p. 41: lists communication barriers with examples and remedies."
+        },
+        {
+          "id": "Q2(c)",
+          "topic": "Active versus passive listening",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 14: compares active and passive listening in a table."
+        },
+        {
+          "id": "Q2(d)",
+          "topic": "Non-verbal communication",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 9-10 and p. 43: explains types of non-verbal communication with examples."
+        },
+        {
+          "id": "Q2(e)",
+          "topic": "Prefixes and suffixes",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 28-29 and p. 41: explains prefixes and suffixes with examples."
+        }
+      ]
+    },
+    {
+      "id": "Q3",
+      "title": "Long answers",
+      "marks": 6,
+      "attempt": 2,
+      "questions": [
+        {
+          "id": "Q3(a)",
+          "topic": "Process of communication",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 8-9 and p. 41: explains each stage of the communication cycle, with a teacher-and-students example in the preceding section."
+        },
+        {
+          "id": "Q3(b)",
+          "topic": "Seven Cs of effective communication",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 11: explains all seven Cs, each with an example."
+        },
+        {
+          "id": "Q3(c)",
+          "topic": "Types of communication",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 9-10 and p. 43: explains verbal, non-verbal, formal, informal and organisational communication with examples."
+        }
+      ]
+    },
+    {
+      "id": "Q4",
+      "title": "Long answers",
+      "marks": 6,
+      "attempt": 2,
+      "questions": [
+        {
+          "id": "Q4(a)",
+          "topic": "Levels of communication",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 10: describes intrapersonal, interpersonal, group and mass communication with examples."
+        },
+        {
+          "id": "Q4(b)",
+          "topic": "Effective presentations",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 14-15: defines a presentation and lists preparation steps and qualities of a good speaker."
+        },
+        {
+          "id": "Q4(c)",
+          "topic": "Interview types and interview skills",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 39-40: describes interview types and gives preparation, delivery and answering skills."
+        }
+      ]
+    },
+    {
+      "id": "Q5",
+      "title": "Long answers",
+      "marks": 6,
+      "attempt": 2,
+      "questions": [
+        {
+          "id": "Q5(a)",
+          "topic": "Formal letter requesting leave",
+          "status": "partial",
+          "evidence": "Exam Prep Kit, p. 31-34: gives the complete formal-letter format and outlines a formal application to a principal. There is no sample letter requesting leave, so the leave-specific content would have to be written by the student."
+        },
+        {
+          "id": "Q5(b)",
+          "topic": "Meeting versus conference",
+          "status": "partial",
+          "evidence": "Exam Prep Kit, p. 15-16: describes meetings and conferences separately and compares them in a single sentence. It does not provide a detailed comparison."
+        },
+        {
+          "id": "Q5(c)",
+          "topic": "Minutes of meeting",
+          "status": "direct",
+          "evidence": "Exam Prep Kit, p. 16: defines minutes of meeting, lists their components and provides a sample layout."
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "total_questions": 14,
+    "direct_matches": 12,
+    "direct_percent": 85.7,
+    "partial_matches": 2,
+    "missed_questions": 0,
+    "covered_questions": 14,
+    "covered_percent": 100.0,
+    "strict_direct_only_marks": 36,
+    "evaluated_marks": 42,
+    "strict_direct_only_marks_percent": 85.7,
+    "marks_including_partial": 42,
+    "marks_including_partial_percent": 100.0,
+    "exam_total_marks": 60
+  },
+  "marks_note": "The photographed Q2 instruction says to attempt any two of five questions, worth 3 marks each (6 marks). Q3, Q4 and Q5 each require any two of three questions worth 6 marks each (36 marks). The photographed sections therefore total 42 marks as printed. The remaining 18 of the paper's 60 marks are outside the evaluated sections."
+}
